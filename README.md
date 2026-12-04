@@ -4,7 +4,7 @@
 ES 첨삭, 일본식 모의면접, 자기분석, 職務経歴書 번역, 일정·서류·비자 체크리스트를 제공합니다.
 
 - 지원자 평가·선별·합격 예측 기능은 만들지 않습니다.
-- 진행 상황: [docs/PLAN.md](docs/PLAN.md) · 결정 기록: [docs/DECISIONS.md](docs/DECISIONS.md) · 변경 내역: [docs/CHANGELOG.md](docs/CHANGELOG.md)
+- 진행 상황: [docs/PLAN.md](docs/PLAN.md) · 결정 기록: [docs/DECISIONS.md](docs/DECISIONS.md) · 배경지식: [docs/BACKGROUND.md](docs/BACKGROUND.md) · 변경 내역: [docs/CHANGELOG.md](docs/CHANGELOG.md)
 
 ## 기능 한눈에
 
